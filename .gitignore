@@ -1,0 +1,12 @@
+# ignore node_modules
+node_modules/
+
+# ignore builds
+dist/
+build/
+
+# environment secrets
+.env
+
+# vscode settings
+.vscode/
